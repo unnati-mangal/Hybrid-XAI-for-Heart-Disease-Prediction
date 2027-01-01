@@ -359,25 +359,7 @@ The result report displays the estimated 10-year CHD risk, feature-level explana
 ![CardioXAI Result Report - Part 2](system-screenshots/image-7.png)
 
 
-
-
-
-## 12. Team Members' Names and Enrollment Numbers
-
-| Team Member | Enrollment Number |
-|---|---|
-| Unnati Mangal | BETN1AI25053 |
-| Anshika Khandelwal | BETN1AI25001 |
-
-**Programme:** B.Tech (AI & ML), Semester III
-
-**Department:** SOCIS
-
-**Institution:** ITM University, Gwalior
-
-**Faculty Guide:** Dr. Pallavi Khatri
-
----
+DEVELOPED BY: ANSHIKA KHANDELWAL AND UNNATI MANGAL 
 
 ### Disclaimer
 
